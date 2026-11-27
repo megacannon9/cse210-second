@@ -2,8 +2,10 @@ using System;
 
 class Program
 {
-    static void Main(string[] args)
+    static void Main()
     {
-        Console.WriteLine("Hello Develop05 World!");
+        Console.WriteLine("Welcome to your Eternal Quest!");
+        GoalManager manager = new GoalManager();
+        manager.Start();
     }
 }
